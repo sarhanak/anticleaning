@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pandas
+python-multipart
+google-generativeai
+python-dotenv
+reportlab
+fastexcel
+xlsx2csv
+openpyxl
+Pillow
+pdf2image
+requests

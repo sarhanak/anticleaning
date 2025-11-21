@@ -1,0 +1,194 @@
+[
+  {
+    "timestamp": "2025-11-21T07:15:01.045121+00:00",
+    "event_type": "AUTO_CLASSIFY",
+    "row_id": null,
+    "original_value": null,
+    "new_value": "Processed 24 rows",
+    "user_hash": "User_1"
+  },
+  {
+    "timestamp": "2025-11-21T07:15:41.099198+00:00",
+    "event_type": "EXPORT",
+    "row_id": null,
+    "original_value": null,
+    "new_value": "Exported 24 rows. Hash: 80ea66fbe55424bff196bb25b7335da9e08ef83865823557300f36c56de7a9dc",
+    "user_hash": "User_1"
+  },
+  {
+    "timestamp": "2025-11-21T07:15:44.146286+00:00",
+    "event_type": "EXPORT",
+    "row_id": null,
+    "original_value": null,
+    "new_value": "Exported 24 rows. Hash: 80ea66fbe55424bff196bb25b7335da9e08ef83865823557300f36c56de7a9dc",
+    "user_hash": "User_1"
+  },
+  {
+    "timestamp": "2025-11-21T07:16:57.263387+00:00",
+    "event_type": "EXPORT",
+    "row_id": null,
+    "original_value": null,
+    "new_value": "Exported 24 rows. Hash: 80ea66fbe55424bff196bb25b7335da9e08ef83865823557300f36c56de7a9dc",
+    "user_hash": "User_1"
+  },
+  {
+    "timestamp": "2025-11-21T07:19:27.717805+00:00",
+    "event_type": "AUTO_CLASSIFY",
+    "row_id": null,
+    "original_value": null,
+    "new_value": "Processed 24 rows",
+    "user_hash": "User_1"
+  },
+  {
+    "timestamp": "2025-11-21T07:19:35.213014+00:00",
+    "event_type": "EXPORT",
+    "row_id": null,
+    "original_value": null,
+    "new_value": "Exported 24 rows. Hash: 80ea66fbe55424bff196bb25b7335da9e08ef83865823557300f36c56de7a9dc",
+    "user_hash": "User_1"
+  },
+  {
+    "timestamp": "2025-11-21T07:27:37.777406+00:00",
+    "event_type": "AUTO_CLASSIFY",
+    "row_id": null,
+    "original_value": null,
+    "new_value": "Processed 18 rows from messycsv.xlsx",
+    "user_hash": "User_1"
+  },
+  {
+    "timestamp": "2025-11-21T07:27:42.579987+00:00",
+    "event_type": "EXPORT",
+    "row_id": null,
+    "original_value": null,
+    "new_value": "Exported 18 rows. Hash: 25aa793039f44c808df7bcd6d43998736882e8bbfede7fcfea0678a765b85d18",
+    "user_hash": "User_1"
+  },
+  {
+    "timestamp": "2025-11-21T07:28:12.527935+00:00",
+    "event_type": "EXPORT",
+    "row_id": null,
+    "original_value": null,
+    "new_value": "Exported 18 rows. Hash: 25aa793039f44c808df7bcd6d43998736882e8bbfede7fcfea0678a765b85d18",
+    "user_hash": "User_1"
+  },
+  {
+    "timestamp": "2025-11-21T07:34:07.754261+00:00",
+    "event_type": "AUTO_CLASSIFY",
+    "row_id": null,
+    "original_value": null,
+    "new_value": "Processed 18 rows from messycsv.xlsx",
+    "user_hash": "User_1"
+  },
+  {
+    "timestamp": "2025-11-21T07:34:16.546844+00:00",
+    "event_type": "EXPORT",
+    "row_id": null,
+    "original_value": null,
+    "new_value": "Exported 18 rows. Hash: 25aa793039f44c808df7bcd6d43998736882e8bbfede7fcfea0678a765b85d18",
+    "user_hash": "User_1"
+  },
+  {
+    "timestamp": "2025-11-21T07:40:26.296304+00:00",
+    "event_type": "AUTO_CLASSIFY",
+    "row_id": null,
+    "original_value": null,
+    "new_value": "Processed 18 rows from messycsv.xlsx",
+    "user_hash": "User_1"
+  },
+  {
+    "timestamp": "2025-11-21T07:40:30.478862+00:00",
+    "event_type": "EXPORT",
+    "row_id": null,
+    "original_value": null,
+    "new_value": "Exported 18 rows. Hash: 25aa793039f44c808df7bcd6d43998736882e8bbfede7fcfea0678a765b85d18",
+    "user_hash": "User_1"
+  },
+  {
+    "timestamp": "2025-11-21T07:48:54.044654+00:00",
+    "event_type": "AUTO_CLASSIFY",
+    "row_id": null,
+    "original_value": null,
+    "new_value": "Processed 18 rows from messycsv.xlsx",
+    "user_hash": "User_1"
+  },
+  {
+    "timestamp": "2025-11-21T07:49:00.062293+00:00",
+    "event_type": "EXPORT",
+    "row_id": null,
+    "original_value": null,
+    "new_value": "Exported 18 rows. Hash: 25aa793039f44c808df7bcd6d43998736882e8bbfede7fcfea0678a765b85d18",
+    "user_hash": "User_1"
+  },
+  {
+    "timestamp": "2025-11-21T08:34:14.438307+00:00",
+    "event_type": "AUTO_CLASSIFY",
+    "row_id": null,
+    "original_value": null,
+    "new_value": "Processed 18 rows from messycsv.xlsx",
+    "user_hash": "User_1"
+  },
+  {
+    "timestamp": "2025-11-21T08:34:16.269217+00:00",
+    "event_type": "EXPORT",
+    "row_id": null,
+    "original_value": null,
+    "new_value": "Exported 18 rows. Hash: 25aa793039f44c808df7bcd6d43998736882e8bbfede7fcfea0678a765b85d18",
+    "user_hash": "User_1"
+  },
+  {
+    "timestamp": "2025-11-21T08:43:38.988210+00:00",
+    "event_type": "AUTO_CLASSIFY",
+    "row_id": null,
+    "original_value": null,
+    "new_value": "Processed 2 rows from test.xlsx",
+    "user_hash": "User_1"
+  },
+  {
+    "timestamp": "2025-11-21T08:44:06.741158+00:00",
+    "event_type": "AUTO_CLASSIFY",
+    "row_id": null,
+    "original_value": null,
+    "new_value": "Processed 2 rows from test.xlsx",
+    "user_hash": "User_1"
+  },
+  {
+    "timestamp": "2025-11-21T08:44:09.124269+00:00",
+    "event_type": "AUTO_CLASSIFY",
+    "row_id": null,
+    "original_value": null,
+    "new_value": "Processed 0 rows from test.png",
+    "user_hash": "User_1"
+  },
+  {
+    "timestamp": "2025-11-21T08:44:55.676395+00:00",
+    "event_type": "AUTO_CLASSIFY",
+    "row_id": null,
+    "original_value": null,
+    "new_value": "Processed 2 rows from test.xlsx",
+    "user_hash": "User_1"
+  },
+  {
+    "timestamp": "2025-11-21T08:44:56.897165+00:00",
+    "event_type": "AUTO_CLASSIFY",
+    "row_id": null,
+    "original_value": null,
+    "new_value": "Processed 0 rows from test.png",
+    "user_hash": "User_1"
+  },
+  {
+    "timestamp": "2025-11-21T08:46:48.509506+00:00",
+    "event_type": "AUTO_CLASSIFY",
+    "row_id": null,
+    "original_value": null,
+    "new_value": "Processed 18 rows from messycsv.xlsx",
+    "user_hash": "User_1"
+  },
+  {
+    "timestamp": "2025-11-21T08:47:01.284421+00:00",
+    "event_type": "EXPORT",
+    "row_id": null,
+    "original_value": null,
+    "new_value": "Exported 18 rows. Hash: b1948070e4b3d32a367af300ce59108b922cb77cdc3fff95d27025320d62c292",
+    "user_hash": "User_1"
+  }
+]
